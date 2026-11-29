@@ -67,6 +67,7 @@ Frameworks for defining agent roles, task delegation, coordination logic, and wo
 - [PydanticAI](https://github.com/pydantic/pydantic-ai) - Production-grade agent framework from the Pydantic team. Type-safe tool calling, dependency injection, and structured output. Supports multi-agent orchestration via agent handoff primitives.
 - [LlamaIndex Workflows](https://docs.llamaindex.ai/en/stable/module_guides/workflow/) - Event-driven, async multi-agent orchestration built into LlamaIndex. Define agents as workflow steps with typed events — clean model for complex agent DAGs.
 - [Dify](https://github.com/langgenius/dify) - Open-source LLM app platform with visual agent builder. Supports multi-agent workflows, tool integration, and knowledge retrieval. 60K+ GitHub stars.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for AI agents. Teams talk to agents in Slack, Teams, Telegram, Discord or email, and every conversation, tool call, log and cost is recorded. Self-hosted on Kubernetes with Helm.
 
 ---
 

@@ -69,6 +69,7 @@ Frameworks for defining agent roles, task delegation, coordination logic, and wo
 - [Dify](https://github.com/langgenius/dify) - Open-source LLM app platform with visual agent builder. Supports multi-agent workflows, tool integration, and knowledge retrieval. 60K+ GitHub stars.
 
 ---
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for AI agents. Teams talk to agents in Slack, Teams, Telegram, Discord or email, and every conversation, tool call, log and cost is recorded. Self-hosted on Kubernetes with Helm.
 
 ## State & Memory
 

@@ -86,6 +86,7 @@ Tools for persisting agent context, shared knowledge, cross-session memory, and 
 - [Weaviate](https://github.com/weaviate/weaviate) - Open-source vector database with built-in vectorization. Modules for text, images, and multi-modal memory. Native GraphQL API.
 - [Pinecone](https://www.pinecone.io) - Managed vector database. Serverless option allows agents to query semantic memory with zero infrastructure. Widely used in production agent deployments.
 - [Haystack DocumentStore](https://docs.haystack.deepset.ai/docs/document-store) - Pluggable document store interface for Haystack agents. Supports Elasticsearch, OpenSearch, Weaviate, Pinecone, and more. Uniform API across backends.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 

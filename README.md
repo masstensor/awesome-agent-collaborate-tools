@@ -112,6 +112,7 @@ Tools for tracing, monitoring, evaluating, and debugging multi-agent systems in 
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source LLM observability. Trace agent runs, visualize spans, and evaluate outputs locally or in the cloud. Built on OpenTelemetry.
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Agent-specific observability and testing. Session replays, cost tracking, failure analysis, and compliance monitoring. Native integrations with CrewAI, AutoGen, LangChain.
 - [Maxim AI](https://www.getmaxim.ai) - Agent quality and observability platform. Evaluation pipelines, red-teaming, and production monitoring for agentic workflows.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Collect step-level model observations and associated receipts for a shared n8n mission identifier.
 - [OpenTelemetry](https://opentelemetry.io) - Vendor-neutral observability framework. Use with [OpenLLMetry](https://github.com/traceloop/openllmetry) for LLM-specific spans and agent traces.
 - [Weights & Biases Weave](https://weave-docs.wandb.ai) - W&B's LLM observability platform. Trace, evaluate, and monitor agent runs with rich visualization.
 - [Traceloop / OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based LLM observability. Automatic instrumentation for LangChain, CrewAI, AutoGen, and 20+ frameworks. Sends traces to any OTel-compatible backend (Datadog, Grafana, etc.).
